@@ -1,0 +1,48 @@
+{
+  "appgroup_id": "6a678acbcee0940bf6135c69",
+  "appgroup_name": "Datei-Upload",
+  "apps": {
+    "einreichung": {
+      "app_id": "6a678ac043088506ab97f815",
+      "name": "Einreichung",
+      "main": false,
+      "controls": {
+        "name": {
+          "identifier": "name",
+          "label": "Name",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": true,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true
+        },
+        "datei": {
+          "identifier": "datei",
+          "label": "Datei",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file (or `null`/`None`).\n\nThe field value will be the URL to download the file in the form `https://my.living-apps.de/files/6a678ac043088506ab97f815/data/<record-id>/<control-identifier>/<internal-id>` (or `null`/`None`).",
+          "required": false,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": null,
+          "in_fulltext_search": true,
+          "in_expert_search": true
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Einreichung"
+    ]
+  }
+}

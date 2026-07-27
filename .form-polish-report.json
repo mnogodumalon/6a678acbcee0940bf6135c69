@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Einreichung": {
+      "placeholders_set": 1,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten mit nur einem Text-Feld. Keine Datumsfelder, keine Numerik, keine Applookups — nichts berechenbar. Der Placeholder zeigt dem User ein Beispiel-Format."
+    }
+  }
+}
